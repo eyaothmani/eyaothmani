@@ -6,6 +6,7 @@ AI & Data Science engineering student (5th year, **Tek-Up**). I build end-to-end
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-eyaothmani.github.io-00a862)](https://eyaothmani.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-eya--othmani-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eya-othmani)
+[![Email](https://img.shields.io/badge/Email-othmanieya00%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:othmanieya00@gmail.com)
 
 ## Projects
 
